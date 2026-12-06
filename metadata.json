@@ -1,0 +1,6 @@
+{
+  "name": "Kitaballah Academy",
+  "description": "Official student certificate showcase and management portal for Kitaballah Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
